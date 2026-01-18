@@ -1,0 +1,13 @@
+{
+  "name": "sap-rules-ui-sample--decision-table-ast",
+  "version": "1.0.0",
+  "author": "SAP SE",
+  "description": "Sample: Rule Builder - Decision Table (Expression Language 2.0)",
+  "scripts": {
+    "start": "ui5 serve",
+    "build": "ui5 build"
+  },
+  "devDependencies": {
+    "@ui5/cli": "^4"
+  }
+}
